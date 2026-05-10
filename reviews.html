@@ -1,0 +1,223 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+   <title> reviews </title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="project-style.css">
+  
+   
+</head>
+<body>
+
+
+ <header>
+
+       <img src="logo.avif" alt="LOGO">  
+            
+            <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about-us.html">About Us</a></li>
+                <li><a href="main-dishes.html">Main Dishes</a></li>
+                <li><a href="appetizers.html">Appetizers</a></li>
+                <li><a href="desserts.html">Desserts</a></li>
+                <li><a href="reservation.html">Reservation</a></li>
+                <li><a href="branches.html">Our Branches</a></li>
+                <li><a href="reviews.html">Customer Reviews</a></li>
+                <li><a href="Join-Us.html">Join Us</a></li>
+                <li><a href="OURAWARDS.html">Our Awards</a></li>
+               <li><a href="Contact-Us.html">Contact Us</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li></li>
+               <li> <input class="search" type="search" id="searchInput" name="search"placeholder="Search..." >  </li>
+                 <button class="search-btn" onclick="searchSite()" aria-label="Search"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+            </ul>
+
+            
+            </nav>
+
+            
+
+        </header>
+        <br>
+
+
+        
+
+
+
+  <div class="container">
+    <h1 class="h1-rev">Customer Reviews <br></h1>
+<br> <br>
+    
+    <div class="review">
+      <h3>Sarah M.</h3>
+      <p>"Absolutely loved the food! The atmosphere was cozy, and the staff were very friendly."</p>
+      <div class="stars">★★★★★</div>
+    </div>
+<br>
+    <div class="review">
+      <h3>Ahmed A.</h3>
+      <p>"A wonderful dining experience. The grilled dishes are a must-try."</p>
+      <div class="stars">★★★★☆</div>
+    </div>
+<br>
+    <div class="review">
+      <h3>Emily R.</h3>
+      <p>"Lovely place for family gatherings. Great variety on the menu."</p>
+      <div class="stars">★★★★★</div>
+    </div>
+<br>
+    
+    <div class="form-section">
+      <h2>Leave a Review</h2>
+      <form class="form-rev">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="comment">Your Review</label>
+        <textarea id="comment" name="comment" rows="4" placeholder="Share your experience" required></textarea>
+
+         <label for="rating">Please select the branch you visited</label>
+        <select id="rating" name="rating" required>
+          <option value="">Select stars</option>
+          <option value="5">Riyadh</option>
+          <option value="4">Dammam</option>
+          <option value="3">Jeddah</option>
+        </select>
+       
+
+        <label for="rating">Rating</label>
+        <select id="rating" name="rating" required>
+          <option value="">Select stars</option>
+          <option value="5">★★★★★ - Excellent</option>
+          <option value="4">★★★★☆ - Very Good</option>
+          <option value="3">★★★☆☆ - Good</option>
+          <option value="2">★★☆☆☆ - Fair</option>
+          <option value="1">★☆☆☆☆ - Poor</option>
+        </select>
+<br>
+        <button  onclick="alert('thank you for your review - we hope you come agin')" class="but-rev" type="submit">Submit Review</button>
+      </form>
+    </div>
+  </div>
+
+<br> <br>
+  
+        
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-column-logo">
+      <img src="logo.avif" alt="Cipriani Logo" height="100" width="200"/>
+      
+    </div>
+    <div class="footer-column">
+      <h3>CUSTOMER CARE</h3>
+      <ul>
+        <li><a href="Contact-Us.html">Contact Us</a></li>
+        <li><a href="https://ciprianifood.com/us/customer/account/create/#">Cipriani Food Account</a></li>
+        <li><a href="reservation.html">Book a Table</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>LEGAL</h3>
+      <ul>
+        <li><a href="https://www.cipriani.com/privacy-policy#">Privacy Policy</a></li>
+        <li><a href="https://www.cipriani.com/terms-and-conditions#">Terms And Conditions</a></li>
+        <li><a href="https://www.cipriani.com/accessibility#">Accessibility</a></li>
+       
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>FOLLOW US</h3>
+      <ul>
+       <li><a href="https://www.facebook.com/Cipriani/#">Facebook</a></li>
+        <li><a href="https://www.instagram.com/cipriani/#">Instagram</a></li>
+        <li><a href="https://x.com/Cipriani/#">X</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>
+      Copyright © 2025, Cipriani, All Rights Reserved.<br />
+      Cipriani Industria S.r.l. - 30124 Venezia - San Marco 1323<br />
+      P.IVA: IT 01836320273 - Capitale Sociale € 100.000 i.v.
+    </p>
+  </div>
+</footer>
+
+
+<script>
+function searchSite() {
+    let query = document.getElementById("searchInput").value.toLowerCase().trim();
+
+    // كلمات البحث → الصفحات
+    const keywords = {
+        // الصفحة الرئيسية
+        "home": "index.html",
+        "الرئيسية": "index.html",
+
+        // من نحن
+        "about": "about-us.html",
+        "about us": "about-us.html",
+        "من نحن": "about-us.html",
+
+        // الأطباق الرئيسية
+        "main dishes": "main-dishes.html",
+        "اطباق رئيسية": "main-dishes.html",
+        "رئيسية": "main-dishes.html",
+
+        // المقبلات
+        "appetizers": "appetizers.html",
+        "مقبلات": "appetizers.html",
+
+        // الحلويات
+        "desserts": "desserts.html",
+        "حلويات": "desserts.html",
+
+        // الحجز
+        "حجز": "reservation.html",
+        "حجز طاولة": "reservation.html",
+        "reservation": "reservation.html",
+        "booking": "reservation.html",
+
+        // الفروع
+        "فروع": "branches.html",
+        "الفروع": "branches.html",
+        "branches": "branches.html",
+
+        // آراء العملاء
+        "reviews": "reviews.html",
+        "customer reviews": "reviews.html",
+        "اراء": "reviews.html",
+        "تقييم": "reviews.html",
+
+        // انضم إلينا
+        "join": "Join-Us.html",
+        "join us": "Join-Us.html",
+        "وظائف": "Join-Us.html",
+
+        // الجوائز
+        "awards": "OURAWARDS.html",
+        "جوائز": "OURAWARDS.html",
+
+        // تواصل معنا
+        "contact": "Contact-Us.html",
+        "contact us": "Contact-Us.html",
+        "تواصل": "Contact-Us.html",
+
+        // المنتجات
+        "products": "products.html",
+        "منتجات": "products.html"
+    };
+
+    if (keywords[query]) {
+        window.location.href = keywords[query];
+    } else {
+        alert("لم يتم العثور على نتيجة مطابقة");
+    }
+}
+</script>
+</body>
+</html>

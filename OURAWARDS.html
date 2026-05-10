@@ -1,0 +1,293 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title> our awards </title>
+  <style>
+    
+header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* يخلي العناصر تبدأ من اليسار */
+    background-color: #bdaa89;
+    padding: 10px 25px; /* قللت المسافة الجانبية */
+    gap: 40px; /* المسافة بين اللوقو والنافبار */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    width: 100%;
+}
+
+header img {
+    width: 110px;
+    height: auto;
+    margin: 0; /* إزالة المسافات الزائدة */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 22px; /* مسافة متناسقة بين الروابط */
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    font-family: "Calisto MT";
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: #795d46;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #131e42;
+    text-decoration: underline;
+}
+
+
+  body {
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background-color: #FFF8F3;
+    }
+    .section {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 50px 10%;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .section:nth-child(even) {
+      flex-direction: row-reverse;
+      background-color: #f1e9db
+    }
+    .section img {
+      width: 45%;
+      max-width: 500px;
+      height: auto;
+      border-radius: 8px;
+    }
+    .text {
+      width: 50%;
+      min-width: 300px;
+    }
+    h2 {
+      margin-top: 0;
+      color: #3f2a23;
+      font-family: "Calisto MT";
+      font-weight: 300;
+      font-size: 50px;
+    }
+    p {
+      color: #83594a;
+       font-family: "Calisto MT";
+       font-size:20px ;
+       
+    }
+
+
+
+
+.footer-column-logo {
+    padding-left: 30px;
+    padding-right: 120px;
+}
+
+.logo img {
+  width: 30px;
+  margin-bottom: 5px;
+}
+
+.footer {
+  background-color: #bdaa89;
+  color: #3b2b28;
+  font-family: "Calisto MT";
+  font-size: 19px;
+  padding: 40px 80px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding-bottom: 30px;
+  border-bottom: 0px solid #eee6d9;
+  background-color: #bdaa89;
+  padding-top: 30px;
+}
+
+
+.footer-column {
+  flex: 1;
+  min-width: 180px;
+  margin: 10px 20px;
+}
+
+.footer-column h3 {
+  font-weight: 29px;
+  margin-bottom: 10px;
+  color: #3f2a23;
+  font-size: 15px;
+  padding-top: 12px;
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #584542;
+  transition: color 0.3s;
+}
+
+.footer-bottom {
+  background-color: #bdaa89;
+  text-align: center;
+  padding-left: 720px;
+  padding-top: 50px;
+  font-size: 15px;
+  color: #53413d;
+}
+.footer-column ul li a:hover {
+   color: #415fc2; 
+}
+
+.search {
+     background-color: #c7beae;
+  border-radius: 10px;
+  width: 115%;
+  height: 110%;
+  border: none;
+}
+
+.search-btn {
+    background-color: #795d46;
+    border: none;
+    border-radius: 8px;
+    padding: 5px 8px;
+    cursor: pointer;
+    color: #fff8f3;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease;
+}
+
+.search-btn:hover {
+    background-color: #131e42;
+}
+
+  </style>
+</head>
+<body>
+
+
+    
+ <header>
+
+       <img src="logo.avif" alt="LOGO">  
+            
+            <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about-us.html">About Us</a></li>
+                <li><a href="main-dishes.html">Main Dishes</a></li>
+                <li><a href="appetizers.html">Appetizers</a></li>
+                <li><a href="desserts.html">Desserts</a></li>
+                <li><a href="reservation.html">Reservation</a></li>
+                <li><a href="branches.html">Our Branches</a></li>
+                <li><a href="reviews.html">Customer Reviews</a></li>
+                <li><a href="Join-Us.html">Join Us</a></li>
+                <li><a href="OURAWARDS.html">Our Awards</a></li>
+                <li><a href="page-10.html">Contact Us</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li></li>
+                <li> <input class="search" type="search" id="searchInput" name="search"placeholder="Search..." >  </li>
+                 <button class="search-btn" onclick="searchSite()" aria-label="Search"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+            </ul>
+
+            
+            </nav>
+
+            
+
+        </header>
+<br>
+    
+
+  <div class="section">
+    <img src="michelin2.jpg" alt="Welcome Image"> 
+    <div class="text">
+      <h2>Michelin Star 2024 </h2>
+      <p> Recognized in the Michelin Guide 2024 for exceptional culinary quality, refined service, and an elegant dining atmosphere. Cipriani Dubai continues to impress with its timeless Italian classics and attention to detail.
+          </p>
+    </div>
+  </div>
+
+
+  <div class="section">
+    <img src="award2.jpg" alt="Harry's Bar Venice"> 
+    <div class="text">
+      <h2> Time Out Dubai Award</h2>
+      <p>Awarded by Time Out Dubai for delivering one of the most refined and luxurious fine dining experiences in the city. Cipriani's signature dishes, world-class service, and stylish setting make it a standout destination.</p>
+    </div>
+  </div>
+
+
+  <div class="section">
+    <img src="AWARD3.png" alt="Our Philosophy"> 
+    <div class="text">
+      <h2> Woueld Culinaey Award </h2>
+      <p>  Cipriani Dubai has been nominated in the World Culinary Awards as one of the Middle East's Best Italian Restaurants - reflecting its reputation for excellence and authenticity. </p>
+    </div>
+  </div>
+<br>
+
+
+  
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-column-logo">
+      <img src="logo.avif" alt="Cipriani Logo" height="100" width="200"/>
+      
+    </div>
+    <div class="footer-column">
+      <h3>CUSTOMER CARE</h3>
+      <ul>
+        <li><a href="Contact-Us.html">Contact Us</a></li>
+        <li><a href="https://ciprianifood.com/us/customer/account/create/#">Cipriani Food Account</a></li>
+        <li><a href="reservation.html">Book a Table</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>LEGAL</h3>
+      <ul>
+        <li><a href="https://www.cipriani.com/privacy-policy#">Privacy Policy</a></li>
+        <li><a href="https://www.cipriani.com/terms-and-conditions#">Terms And Conditions</a></li>
+        <li><a href="https://www.cipriani.com/accessibility#">Accessibility</a></li>
+       
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>FOLLOW US</h3>
+      <ul>
+        <li><a href="https://www.facebook.com/Cipriani/#">Facebook</a></li>
+        <li><a href="https://www.instagram.com/cipriani/#">Instagram</a></li>
+        <li><a href="https://x.com/Cipriani/#">X</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>
+      Copyright © 2025, Cipriani, All Rights Reserved.<br />
+      Cipriani Industria S.r.l. - 30124 Venezia - San Marco 1323<br />
+      P.IVA: IT 01836320273 - Capitale Sociale € 100.000 i.v.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

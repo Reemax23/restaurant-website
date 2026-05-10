@@ -1,0 +1,419 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> about us </title>
+  <style>
+header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* يخلي العناصر تبدأ من اليسار */
+    background-color: #bdaa89;
+    padding: 10px 25px; /* قللت المسافة الجانبية */
+    gap: 40px; /* المسافة بين اللوقو والنافبار */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    width: 100%;
+}
+
+header img {
+    width: 110px;
+    height: auto;
+    margin: 0; /* إزالة المسافات الزائدة */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 22px; /* مسافة متناسقة بين الروابط */
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    font-family: "Calisto MT";
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: #795d46;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #131e42;
+    text-decoration: underline;
+}
+body {
+    background-color: #FFF8F3;
+    margin: 0;
+  padding: 0;
+   font-family: "Calisto MT" ;
+  
+}
+
+    .section {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 50px 10%;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .section:nth-child(even) {
+      flex-direction: row-reverse;
+      background-color: #f1e9db;
+    }
+    .section img {
+      width: 45%;
+      max-width: 500px;
+      height: auto;
+      border-radius: 8px;
+    }
+    .text {
+      width: 50%;
+      min-width: 300px;
+    }
+    h2 {
+      margin-top: 0;
+      color: #3f2a23;
+      font-family: "Calisto MT";
+      font-weight: 300;
+      font-size: 50px;
+    }
+    p {
+      color: #83594a;
+       font-family: "Calisto MT";
+       font-size:20px ;
+       
+    }
+
+
+
+
+    
+.footer-column-logo {
+    padding-left: 30px;
+    padding-right: 120px;
+}
+
+.logo img {
+  width: 30px;
+  margin-bottom: 5px;
+}
+
+.footer {
+  background-color: #bdaa89;
+  color: #3b2b28;
+  font-family: "Calisto MT";
+  font-size: 19px;
+  padding: 40px 80px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding-bottom: 30px;
+  border-bottom: 0px solid #eee6d9;
+  background-color: #bdaa89;
+  padding-top: 30px;
+}
+
+
+.footer-column {
+  flex: 1;
+  min-width: 180px;
+  margin: 10px 20px;
+}
+
+.footer-column h3 {
+  font-weight: 29px;
+  margin-bottom: 10px;
+  color: #3f2a23;
+  font-size: 15px;
+  padding-top: 12px;
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #584542;
+  transition: color 0.3s;
+}
+
+.footer-bottom {
+  background-color: #bdaa89;
+  text-align: center;
+  padding-left: 720px;
+  padding-top: 50px;
+  font-size: 15px;
+  color: #53413d;
+}
+.footer-column ul li a:hover {
+   color: #415fc2; 
+}
+
+.search {
+     background-color: #c7beae;
+  border-radius: 10px;
+  width: 115%;
+  height: 110%;
+  border: none;
+}
+
+.search-btn {
+    background-color: #795d46;
+    border: none;
+    border-radius: 8px;
+    padding: 5px 8px;
+    cursor: pointer;
+    color: #fff8f3;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease;
+}
+
+.search-btn:hover {
+    background-color: #131e42;
+}
+
+  </style>
+
+
+   
+</head>
+
+<body>
+
+
+ <header>
+
+       <img src="logo.avif" alt="LOGO">  
+            
+            <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about-us.html">About Us</a></li>
+                <li><a href="main-dishes.html">Main Dishes</a></li>
+                <li><a href="appetizers.html">Appetizers</a></li>
+                <li><a href="desserts.html">Desserts</a></li>
+                <li><a href="reservation.html">Reservation</a></li>
+                <li><a href="branches.html">Our Branches</a></li>
+                <li><a href="reviews.html">Customer Reviews</a></li>
+                <li><a href="Join-Us.html">Join Us</a></li>
+                <li><a href="OURAWARDS.html">Our Awards</a></li>
+               <li><a href="Contact-Us.html">Contact Us</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li></li>
+                <li> <input class="search" type="search" id="searchInput" name="search"placeholder="Search..." >  </li>
+                 <button class="search-btn" onclick="searchSite()" aria-label="Search"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+            </ul>
+
+            
+            </nav>
+
+            
+
+        </header>
+
+<br>
+
+
+
+
+<div style="display: flex; justify-content: center; padding: 40px 0;">
+  <video controls autoplay muted loop style="width: 100%; max-width: 1300px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+    <source src="Cipriani Yas Island.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</div>
+
+
+ 
+  <div class="section">
+    <img src="IMG_3450.jpeg" alt="Welcome Image"> 
+    <div class="text">
+      <h2>Welcome to Cipriani</h2>
+      <p>Where timeless Italian heritage meets global sophistication. Since our beginnings in Venice, we've continued to offer an exceptional dining experience defined by elegance, authenticity, and hospitality.</p>
+    </div>
+  </div>
+
+ 
+  <div class="section">
+    <img src="IMG_3458.jpeg" alt="Harry's Bar Venice"> 
+    <div class="text">
+      <h2>Harry's Bar - Venice</h2>
+      <p>On May 13, 1931, Giuseppe Cipriani Sr. opened the legendary Harry's Bar in Venice. It became a gathering place for artists, aristocrats, and royalty - including Hemingway and Hepburn. The bar's charm lay in its service, freedom, and lack of pretension.</p>
+    </div>
+  </div>
+
+  
+  <div class="section">
+    <img src="IMG_3454.jpeg" alt="Our Philosophy"> 
+    <div class="text">
+      <h2>Our Philosophy</h2>
+      <p>At Cipriani, we aspire to be the premier destination for lovers of refined Italian cuisine. We go beyond serving meals - we offer a memorable experience where flavor, tradition, and elegance come together with hospitality that has defined us for nearly a century.</p>
+    </div>
+  </div>
+
+
+  <div class="section">
+    <img src="IMG_1060.jpeg" alt="Giuseppe Cipriani"> 
+    <div class="text">
+      <h2>Our Founder</h2>
+      <p>Giuseppe Cipriani, born in 1900, was a visionary who revolutionized the dining scene with elegance and simplicity. His legacy lives on through the iconic Harry's Bar, and his creations like Carpaccio and the Bellini.</p>
+    </div>
+  </div>
+
+ 
+  <div class="section">
+    <img src="IMG_3459.jpeg" alt="Heritage">
+    <div class="text">
+      <h2>Heritage</h2>
+      <p>In 2001, Harry's Bar was declared a national landmark by the Ministry of Cultural Affairs - the only establishment in Italy to receive this honor in the last 100 years, recognized for its cultural impact on 20th-century Venice.</p>
+    </div>
+  </div>
+
+ 
+  <div class="section">
+    <img src="IMG_3286.jpeg" alt="Carpaccio"> 
+    <div class="text">
+      <h2>Carpaccio</h2>
+      <p>When the Countess Amalia Nani Mocenigo was advised to eat raw meat, Giuseppe Cipriani created a dish of thinly sliced raw beef. He named it after the Venetian painter Carpaccio, inspired by the dish's color and a major exhibition in Venice that year.</p>
+    </div>
+  </div>
+
+
+  <div class="section">
+    <img src="IMG_3466..jpeg" alt="Bellini Cocktail"> 
+    <div class="text">
+      <h2>The Original Bellini</h2>
+      <p>In 1948, Giuseppe Cipriani created the Bellini - a pink, fruity cocktail made from white peach puree and sparkling wine. Inspired by the Venetian painter Giovanni Bellini, it became a timeless classic in the world of cocktails.</p>
+    </div>
+  </div>
+
+
+
+  
+
+
+  
+        
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-column-logo">
+      <img src="logo.avif" alt="Cipriani Logo" height="100" width="200"/>
+      
+    </div>
+    <div class="footer-column">
+      <h3>CUSTOMER CARE</h3>
+      <ul>
+        <li><a href="Contact-Us.html">Contact Us</a></li>
+        <li><a href="https://ciprianifood.com/us/customer/account/create/#">Cipriani Food Account</a></li>
+        <li><a href="reservation.html">Book a Table</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>LEGAL</h3>
+      <ul>
+        <li><a href="https://www.cipriani.com/privacy-policy#">Privacy Policy</a></li>
+        <li><a href="https://www.cipriani.com/terms-and-conditions#">Terms And Conditions</a></li>
+        <li><a href="https://www.cipriani.com/accessibility#">Accessibility</a></li>
+       
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>FOLLOW US</h3>
+      <ul>
+       <LI><a href="https://www.facebook.com/Cipriani/#">Facebook</a></li>
+        <li><a href="https://www.instagram.com/cipriani/#">Instagram</a></li>
+        <li><a href="https://x.com/Cipriani/#">X</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>
+      Copyright ©    2025, Cipriani, All Rights Reserved.<br />
+      Cipriani Industria S.r.l. - 30124 Venezia - San Marco 1323<br />
+      P.IVA: IT 01836320273 - Capitale Sociale € 100.000 i.v.
+    </p>
+  </div>
+</footer>
+
+
+<script>
+function searchSite() {
+    let query = document.getElementById("searchInput").value.toLowerCase().trim();
+
+    // كلمات البحث → الصفحات
+    const keywords = {
+        // الصفحة الرئيسية
+        "home": "index.html",
+        "الرئيسية": "index.html",
+
+        // من نحن
+        "about": "about-us.html",
+        "about us": "about-us.html",
+        "من نحن": "about-us.html",
+
+        // الأطباق الرئيسية
+        "main dishes": "main-dishes.html",
+        "اطباق رئيسية": "main-dishes.html",
+        "رئيسية": "main-dishes.html",
+
+        // المقبلات
+        "appetizers": "appetizers.html",
+        "مقبلات": "appetizers.html",
+
+        // الحلويات
+        "desserts": "desserts.html",
+        "حلويات": "desserts.html",
+
+        // الحجز
+        "حجز": "reservation.html",
+        "حجز طاولة": "reservation.html",
+        "reservation": "reservation.html",
+        "booking": "reservation.html",
+
+        // الفروع
+        "فروع": "branches.html",
+        "الفروع": "branches.html",
+        "branches": "branches.html",
+
+        // آراء العملاء
+        "reviews": "reviews.html",
+        "customer reviews": "reviews.html",
+        "اراء": "reviews.html",
+        "تقييم": "reviews.html",
+
+        // انضم إلينا
+        "join": "Join-Us.html",
+        "join us": "Join-Us.html",
+        "وظائف": "Join-Us.html",
+
+        // الجوائز
+        "awards": "OURAWARDS.html",
+        "جوائز": "OURAWARDS.html",
+
+        // تواصل معنا
+        "contact": "Contact-Us.html",
+        "contact us": "Contact-Us.html",
+        "تواصل": "Contact-Us.html",
+
+        // المنتجات
+        "products": "products.html",
+        "منتجات": "products.html"
+    };
+
+    if (keywords[query]) {
+        window.location.href = keywords[query];
+    } else {
+        alert("لم يتم العثور على نتيجة مطابقة");
+    }
+}
+</script>
+</body>
+</html>
